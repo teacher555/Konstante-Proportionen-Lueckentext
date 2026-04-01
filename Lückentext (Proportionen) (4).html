@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaktives Lernen: Gesetz der konstanten Proportionen</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background: #eef2f3;
+            color: #2c3e50;
+            padding: 40px 20px;
+            line-height: 1.8;
+        }
+        .quiz-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-left: 10px solid #3498db;
+        }
+        h1 {
+            color: #2980b9;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+        .text-section {
+            font-size: 1.15rem;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+        select {
+            font-size: 1rem;
+            padding: 4px;
+            border: 2px solid #bdc3c7;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        select:focus {
+            outline: none;
+            border-color: #3498db;
+        }
+        .correct {
+            background-color: #2ecc71 !important;
+            color: white;
+            border-color: #27ae60;
+        }
+        .wrong {
+            background-color: #e74c3c !important;
+            color: white;
+            border-color: #c0392b;
+        }
+        .btn-check {
+            display: block;
+            width: 250px;
+            margin: 40px auto;
+            padding: 15px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+            transition: transform 0.2s, background 0.3s;
+        }
+        .btn-check:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+        }
+        #summary {
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 8px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>🧪 Chemie-Labor: Gesetzmäßigkeiten</h1>
+    
+    <div class="text-section">
+        Das Gesetz der konstanten Proportionen ist ein fundamentales Prinzip der Chemie, das besagt, dass die Elemente in einer bestimmten chemischen Verbindung immer in einem ganz bestimmten und 
+        <select id="l1" data-ans="unveränderlichen">
+            <option value="">---?</option>
+            <option value="wechselhaften">wechselhaften</option>
+            <option value="unveränderlichen">unveränderlichen</option>
+            <option value="gasförmigen">gasförmigen</option>
+            <option value="zufälligen">zufälligen</option>
+            <option value="flüssigen">flüssigen</option>
+            <option value="verdoppelten">verdoppelten</option>
+        </select> Verhältnis vorkommen. 
+
+        Wie du in den Versuchen zu Magnesiumoxid, Eisensulfid, Kupfersulfid und Aluminiumiodid sehen kannst, reagieren Stoffe niemals in 
+        <select id="l2" data-ans="beliebigen">
+            <option value="">---?</option>
+            <option value="festen">festen</option>
+            <option value="beliebigen">beliebigen</option>
+            <option value="linearen">linearen</option>
+            <option value="atomaren">atomaren</option>
+            <option value="metallischen">metallischen</option>
+            <option value="sichtbaren">sichtbaren</option>
+        </select> Massen miteinander, sondern folgen einer festen Ordnung. 
+
+        Wenn wir beispielsweise die Verbrennung von Magnesium betrachten, zeigt sich bei der Untersuchung der Massen von Magnesium und Sauerstoff, dass das Verhältnis der Masse des Sauerstoffs zur Masse des Magnesiums bei jeder Messung 
+        <select id="l3" data-ans="identisch">
+            <option value="">---?</option>
+            <option value="höher">höher</option>
+            <option value="identisch">identisch</option>
+            <option value="geringer">geringer</option>
+            <option value="unklar">unklar</option>
+            <option value="ungleich">ungleich</option>
+            <option value="doppelt">doppelt</option>
+        </select> bleibt, egal ob man kleine Mengen wie 1,20 g Magnesium oder größere Mengen wie 6,00 g einsetzt. 
+
+        Diese Gesetzmäßigkeit lässt sich auch bei der Synthese von Aluminiumiodid beobachten, wo die Masse des Aluminiums und die Masse des entstandenen Produkts genutzt werden, um durch 
+        <select id="l4" data-ans="Subtraktion">
+            <option value="">---?</option>
+            <option value="Addition">Addition</option>
+            <option value="Multiplikation">Multiplikation</option>
+            <option value="Subtraktion">Subtraktion</option>
+            <option value="Division">Division</option>
+            <option value="Schätzung">Schätzung</option>
+            <option value="Potenzierung">Potenzierung</option>
+        </select> die „versteckte“ Masse des Iods zu bestimmen und so die Konstanz der Proportionen mathematisch zu beweisen. 
+
+        In der Praxis bedeutet dies, dass der 
+        <select id="l5" data-ans="prozentuale">
+            <option value="">---?</option>
+            <option value="prozentuale">prozentuale</option>
+            <option value="räumliche">räumliche</option>
+            <option value="elektrische">elektrische</option>
+            <option value="zeitliche">zeitliche</option>
+            <option value="farbliche">farbliche</option>
+            <option value="magnetische">magnetische</option>
+        </select> Anteil der beteiligten Elemente am fertigen Produkt, etwa bei der Reaktion von Kupfer und Schwefel zu Kupfersulfid, für jeden Versuch absolut gleich bleibt, was die Gesetzmäßigkeit chemischer Reaktionen unterstreicht. 
+
+        Selbst wenn man versucht, Stoffe in einem willkürlichen Verhältnis zur Reaktion zu bringen, wie zum Beispiel 5,00 g Magnesium mit 5,00 g Sauerstoff, wird einer der Stoffe im 
+        <select id="l6" data-ans="Überschuss">
+            <option value="">---?</option>
+            <option value="Vakuum">Vakuum</option>
+            <option value="Zustand">Zustand</option>
+            <option value="Nichts">Nichts</option>
+            <option value="Mangel">Mangel</option>
+            <option value="Überschuss">Überschuss</option>
+            <option value="Gleichgewicht">Gleichgewicht</option>
+        </select> vorhanden sein und nach der Reaktion unverändert übrig bleiben, weil die chemische Verbindung nur ihr spezifisch festgelegtes Eigenverhältnis akzeptiert. 
+
+        Auch bei der Bildung von Eisensulfid gilt das 
+        <select id="l7" data-ans="Massenerhaltungsgesetz">
+            <option value="">---?</option>
+            <option value="Energiegesetz">Energiegesetz</option>
+            <option value="Massenerhaltungsgesetz">Massenerhaltungsgesetz</option>
+            <option value="Hebelgesetz">Hebelgesetz</option>
+            <option value="Trägheitsgesetz">Trägheitsgesetz</option>
+            <option value="Volumengesetz">Volumengesetz</option>
+            <option value="Druckgesetz">Druckgesetz</option>
+        </select> als Grundlage, welches uns erlaubt, die Schwefelmasse als Differenz zwischen Produkt und Metall zu berechnen und damit zu zeigen, dass das Verhältnis von Eisen zu Schwefel stets 
+        <select id="l8" data-ans="stabil">
+            <option value="">---?</option>
+            <option value="schwankend">schwankend</option>
+            <option value="instabil">instabil</option>
+            <option value="flüchtig">flüchtig</option>
+            <option value="flüssig">flüssig</option>
+            <option value="gasförmig">gasförmig</option>
+            <option value="stabil">stabil</option>
+        </select> ist, ungeachtet der Ausgangswerte. 
+
+        Diese Beobachtungen waren historisch entscheidend für die Entwicklung der modernen 
+        <select id="l9" data-ans="Atomhypothese">
+            <option value="">---?</option>
+            <option value="Zellentheorie">Zellentheorie</option>
+            <option value="Evolutionstheorie">Evolutionstheorie</option>
+            <option value="Atomhypothese">Atomhypothese</option>
+            <option value="Lichtquantenhypothese">Lichtquantenhypothese</option>
+            <option value="Urknalltheorie">Urknalltheorie</option>
+            <option value="Kontinentaldrift">Kontinentaldrift</option>
+        </select> durch John Dalton, da sich das immer gleiche Massenverhältnis, wie man es auch beim Kochsalz mit exakt 40 % Natrium und 60 % Chlor findet, am einfachsten dadurch erklären lässt, dass Verbindungen aus einer festen Anzahl von Atomen mit jeweils spezifischem Eigengewicht aufgebaut sind. 
+
+        Grafisch dargestellt ergibt sich aus diesen konstanten Werten bei der Auswertung im Koordinatensystem immer eine 
+        <select id="l10" data-ans="Ursprungsgerade">
+            <option value="">---?</option>
+            <option value="Parabel">Parabel</option>
+            <option value="Hyperbel">Hyperbel</option>
+            <option value="Kurve">Kurve</option>
+            <option value="Ursprungsgerade">Ursprungsgerade</option>
+            <option value="Zickzacklinie">Zickzacklinie</option>
+            <option value="Wellenlinie">Wellenlinie</option>
+        </select>, die verdeutlicht, dass die Zunahme eines Stoffes eine präzise proportionale (= lineare) Zunahme des Reaktionspartners erfordert, um restlos zu reagieren.
+    </div>
+
+    <button class="btn-check" onclick="evaluateQuiz()">Ergebnis auswerten</button>
+
+    <div id="summary"></div>
+</div>
+
+<script>
+    function evaluateQuiz() {
+        const selects = document.querySelectorAll('select');
+        let correctCount = 0;
+        let total = selects.length;
+
+        selects.forEach(select => {
+            const userVal = select.value;
+            const correctVal = select.getAttribute('data-ans');
+
+            if (userVal === correctVal) {
+                select.className = 'correct';
+                correctCount++;
+            } else {
+                select.className = 'wrong';
+            }
+        });
+
+        const summary = document.getElementById('summary');
+        summary.style.display = 'block';
+        summary.innerHTML = `Ergebnis: ${correctCount} von ${total} richtig!`;
+        
+        if (correctCount === total) {
+            summary.style.background = "#2ecc71";
+            summary.style.color = "white";
+        } else {
+            summary.style.background = "#f1c40f";
+            summary.style.color = "#2c3e50";
+        }
+    }
+</script>
+
+</body>
+</html>
